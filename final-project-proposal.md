@@ -9,3 +9,4 @@ using code to express the change of season. Most of this project are motion grap
 *skills need to learn: 3D in p5.js , sound
 1. 11/28, finish 4 seasons. thinking how to add transition in 4 seasons.
 2. 12/5, adding sound and some interaction in sketch .
+3. 12/12, correct.
