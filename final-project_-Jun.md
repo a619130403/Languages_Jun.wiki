@@ -1,10 +1,11 @@
 [Here is the link of my final project.](https://www.openprocessing.org/sketch/487399)
 
-Title: Season
 
-Author: Jun Huang
+Jun Huang
 
 Professor:Allison Berkoy
+
+Title: Season
 
 Description: Using code to express different emotions in each season.
  
